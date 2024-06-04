@@ -1,1 +1,3 @@
-HOLISYCV
+HOLISYCV is a fun challenge themed around Holi festival images.  players are presented with a set of random pictures and need to search for targets listed based on the goals. Players have ample time to observe and understand their targets, and after the pictures turn grey, the countdown begins, and players need to quickly click the correct picture. If the challenge is successful, players will advance to the next round and earn points. On the  home page, players can choose the number of targets they need to search for. Now, start your challenge!
+
+# **Contact us:[fadfafdsuzpns@icloud.com](mailto:fadfafdsuzpns@icloud.com)**
